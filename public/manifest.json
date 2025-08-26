@@ -1,0 +1,49 @@
+{
+  "name": "NexusRank Pro - AI-Powered SEO Toolkit",
+  "short_name": "NexusRank Pro",
+  "description": "Professional AI-powered SEO and writing tools for content creators, marketers, and businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "business", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI SEO Writer",
+      "short_name": "SEO Writer",
+      "url": "/?tool=seo-write",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "AI Humanizer",
+      "short_name": "Humanizer",
+      "url": "/?tool=humanize",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
